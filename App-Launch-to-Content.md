@@ -41,7 +41,7 @@ Generate links to task lists displaying filtered views of tasks.
 
 ```html
 <a href="alfresco://tasks/filter?due=overdue">Overdue</a>
-<a href="alfresco://tasks/filter?priority=high&due=overdue">High Priority Overdue</a>
+<a href="alfresco://tasks/filter?priority=high&amp;due=overdue">High Priority Overdue</a>
 ```
 
 
