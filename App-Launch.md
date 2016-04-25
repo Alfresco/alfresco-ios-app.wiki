@@ -1,4 +1,4 @@
-# Alfresco Mobile for iOS: App Launch Examples
+# Alfresco Mobile for iOS: App Launch Fundamentals
 
 Apple allows iOS apps to register a custom URL scheme, which allows them to be launched from web pages and third party apps. This page documents a number of ways you, as a web developer, can author HTML and JavaScript to launch the Alfresco Mobile app. We will also demonstrate several different ways to handle cases where the app is not installed on a device.
 
